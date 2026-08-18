@@ -13,6 +13,11 @@ const sponsors = [
     logo: "/sponsors/mathworks-logo.jpg",
     url: "https://www.mathworks.com/",
   },
+  {
+    name: "Techne",
+    logo: "/sponsors/techne.png",
+    url: "https://alex.technesummit.com/2026",
+  },
   { name: "JLCPCB", logo: "/sponsors/jlcpcb.png", url: "https://jlcpcb.com/" },
   {
     name: "HITEC",
