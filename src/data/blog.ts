@@ -594,6 +594,26 @@ export const BLOG_POSTS: BlogPostFull[] = [
     author : "Structure Team",
     readTime : " 3 min read",
   },
+  {
+    id: 62,
+    title: "Power Distribution Board",
+    excerpt:
+    "Our team is currently working on this season’s Power Distribution Board that we design on Altium Designer. We design it from scratch to fit our specific components with their ratings; our telemetry link and RC link device, camera, flight controller. we have started by studying the ratings of this season’s components to define the blocks needed, then researched different protection methods, and are currently in the beginnings of the implementation period.",
+    category : "hardware", 
+    date : "Nov 2026",
+    author : "Hardware Team",
+    readTime : " 2 min read",
+  },  
+  {
+    id: 63,
+    title: " EV charger PCB",
+    excerpt:  
+    " our team is working on the research and conceptual design part of the EV charger project. The design will be done according to the European standards. So far, we have completed the voltage and current measurement block, NFC, and the fan relay.",          
+    category : "hardware", 
+    date : "Nov 2026",
+    author : "Hardware Team",
+    readTime : " 2 min read",
+  }
 ];
 
 export interface BlogFilter {
