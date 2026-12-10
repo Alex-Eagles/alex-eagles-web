@@ -599,6 +599,7 @@ export const BLOG_POSTS: BlogPostFull[] = [
     title: "Power Distribution Board",
     excerpt:
     "Our team is currently working on this season’s Power Distribution Board that we design on Altium Designer. We design it from scratch to fit our specific components with their ratings; our telemetry link and RC link device, camera, flight controller. we have started by studying the ratings of this season’s components to define the blocks needed, then researched different protection methods, and are currently in the beginnings of the implementation period.",
+    image: "/images/blog/PDB_v1.png",
     category : "hardware", 
     date : "Nov 2026",
     author : "Hardware Team",
@@ -609,6 +610,7 @@ export const BLOG_POSTS: BlogPostFull[] = [
     title: " EV charger PCB",
     excerpt:  
     " our team is working on the research and conceptual design part of the EV charger project. The design will be done according to the European standards. So far, we have completed the voltage and current measurement block, NFC, and the fan relay.",          
+    image: "/images/blog/PDB_v1.png",
     category : "hardware", 
     date : "Nov 2026",
     author : "Hardware Team",
