@@ -590,7 +590,7 @@ export const BLOG_POSTS: BlogPostFull[] = [
     image: "/images/blog/nesting.png",
     
     category : "structure",
-    date : "Nov 20226",
+    date : "Nov 2026",
     author : "Structure Team",
     readTime : " 3 min read",
   },
