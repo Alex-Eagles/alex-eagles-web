@@ -570,6 +570,30 @@ export const BLOG_POSTS: BlogPostFull[] = [
     author: "AI Team",
     readTime: "1 min read",
   },
+  {
+    id: 60,
+    title: "Horizontal Tail Design Using Previous-Year Aircraft Parameters",
+    excerpt:
+    "The structure team trainees designed a horizontal tail  using parameters from a previous-season aircraft. This task helped them practice Fusion 360 and build their CAD skills.",
+    image: "/images/blog/training.png",
+    imageFit: "contain",
+    category : "structure",
+    date: "Oct 2026"  ,
+    author : "Structure Team",
+    readTime : "1 min read",
+  },
+  {
+    id: 61,
+    title: "Alex Eagles Nest, 2D CNC Nesting Software",
+    excerpt:
+    "Developed Alex Eagles Nest, a Python-based 2D nesting software for wood laser cutting. Featuring automatic and manual nesting, kerf compensation, grain direction control, and advanced material optimization, the application minimizes material waste while improving cutting precision and manufacturing efficiency.",
+    image: "/images/blog/nesting.png",
+    
+    category : "structure",
+    date : "Nov 20226",
+    author : "Structure Team",
+    readTime : " 3 min read",
+  },
 ];
 
 export interface BlogFilter {
