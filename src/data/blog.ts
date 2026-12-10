@@ -612,8 +612,8 @@ export const BLOG_POSTS: BlogPostFull[] = [
     category : "hardware", 
     date : "Nov 2026",
     author : "Hardware Team",
-    readTime : " 2 min read",
-  }
+    readTime : " 2 min read" ,
+  },
 ];
 
 export interface BlogFilter {
