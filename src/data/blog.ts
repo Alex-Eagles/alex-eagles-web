@@ -645,8 +645,7 @@ export const BLOG_POSTS: BlogPostFull[] = [
     "With the arrival of our new avionics equipment, we shifted part of our focus toward understanding the new system and learning how to configure, connect, and test its components. We successfully connected the HM30 system with the new CUAV V5+ flight controller and air unit, and managed to receive telemetry data in Mission Planner. We also connected a small FPV camera to test the video transmission and get a first look at how the camera system works. This was an important step toward becoming familiar with our new hardware and preparing to integrate it with our own GCS.",
     image: "/images/blog/new_system.webp",
     category : "software",    
-    date : "8 dec
-     2026",
+    date : "8 dec 2026",
     author : "Software Team",
     readTime : " 3 min read" ,
   }
