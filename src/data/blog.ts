@@ -616,6 +616,17 @@ export const BLOG_POSTS: BlogPostFull[] = [
     author : "Hardware Team",
     readTime : " 2 min read" ,
   },
+  {
+    id: 64,
+    title: "1st Flight test and new learning the GCS basics",
+    excerpt:
+    "We started by introducing the team to the basics of Electron, React, and Flask, using small practical tasks to help everyone get familiar with the technologies and understand how they work together. Alongside that, we explored our old GCS to understand how it was structured and learned how to trace its functions and parameters. We also had a test flight with our test drone, where the team got the chance to learn how to operate the drone independently and fly a mission on their own.",
+    image: "C:\\Users\\Mariyam\\Downloads\\firstflight.webp",
+    category : "software",
+    date : "oct 2026",
+    author : "Software Team",
+    readTime : " 3 min read" ,
+  }
 ];
 
 export interface BlogFilter {
