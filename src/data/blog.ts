@@ -130,6 +130,39 @@ export interface BlogPostFull {
  * mostly belongs to, so the footer of every card reads the same way.
  */
 export const BLOG_POSTS: BlogPostFull[] = [
+   {
+    id: 66,
+    title: " New System Integration and Testing",
+    excerpt:  
+    "With the arrival of our new avionics equipment, we shifted part of our focus toward understanding the new system and learning how to configure, connect, and test its components. We successfully connected the HM30 system with the new CUAV V5+ flight controller and air unit, and managed to receive telemetry data in Mission Planner. We also connected a small FPV camera to test the video transmission and get a first look at how the camera system works. This was an important step toward becoming familiar with our new hardware and preparing to integrate it with our own GCS.",
+    image: "/images/blog/new_system.webp",
+    category : "software",    
+    date : "8 dec 2026",
+    author : "Software Team",
+    readTime : " 3 min read" ,
+  },
+  {
+    id: 65,
+    title: "New Desktop GCS",
+    excerpt:  
+    "After building the necessary foundations, we moved on to developing our new desktop GCS. We set up the Electron application shell and started building the basic user interface, including the main station layout and telemetry dashboard. We also established the Flask backend to handle the station's backend operations and began researching map integration options to decide how to implement the map in our new system.",    
+    image: "/images/blog/new_gcs.webp",
+    category : "software", 
+    date : "30 nov 2026",
+    author : "Software Team",
+    readTime : " 3 min read" ,
+  },
+  {
+    id: 64,
+    title: "1st Flight test and new learning the GCS basics",
+    excerpt:
+    "We started by introducing the team to the basics of Electron, React, and Flask, using small practical tasks to help everyone get familiar with the technologies and understand how they work together. Alongside that, we explored our old GCS to understand how it was structured and learned how to trace its functions and parameters. We also had a test flight with our test drone, where the team got the chance to learn how to operate the drone independently and fly a mission on their own.",
+    image: "/images/blog/firstflight.webp",
+    category : "software",
+    date : "19 oct 2026",
+    author : "Software Team",
+    readTime : " 3 min read" ,
+  },
   {
     id: 16,
     title: "Flight Controller v2: Revising the Design",
@@ -615,42 +648,9 @@ export const BLOG_POSTS: BlogPostFull[] = [
     date : "Nov 2026",
     author : "Hardware Team",
     readTime : " 2 min read" ,
-  },
-   {
-    id: 64,
-    title: "1st Flight test and new learning the GCS basics",
-    excerpt:
-    "We started by introducing the team to the basics of Electron, React, and Flask, using small practical tasks to help everyone get familiar with the technologies and understand how they work together. Alongside that, we explored our old GCS to understand how it was structured and learned how to trace its functions and parameters. We also had a test flight with our test drone, where the team got the chance to learn how to operate the drone independently and fly a mission on their own.",
-    image: "/images/blog/firstflight.webp",
-    category : "software",
-    date : "19 oct 2026",
-    author : "Software Team",
-    readTime : " 3 min read" ,
-  },
-  {
-    id: 65,
-    title: "New Desktop GCS",
-    excerpt:  
-    "After building the necessary foundations, we moved on to developing our new desktop GCS. We set up the Electron application shell and started building the basic user interface, including the main station layout and telemetry dashboard. We also established the Flask backend to handle the station's backend operations and began researching map integration options to decide how to implement the map in our new system.",    
-    image: "/images/blog/new_gcs.webp",
-    category : "software", 
-    date : "30 nov 2026",
-    author : "Software Team",
-    readTime : " 3 min read" ,
-  },
-  {
-    id: 66,
-    title: " New System Integration and Testing",
-    excerpt:  
-    "With the arrival of our new avionics equipment, we shifted part of our focus toward understanding the new system and learning how to configure, connect, and test its components. We successfully connected the HM30 system with the new CUAV V5+ flight controller and air unit, and managed to receive telemetry data in Mission Planner. We also connected a small FPV camera to test the video transmission and get a first look at how the camera system works. This was an important step toward becoming familiar with our new hardware and preparing to integrate it with our own GCS.",
-    image: "/images/blog/new_system.webp",
-    category : "software",    
-    date : "8 dec 2026",
-    author : "Software Team",
-    readTime : " 3 min read" ,
   }
+  
 
- 
 ];
 
 export interface BlogFilter {
